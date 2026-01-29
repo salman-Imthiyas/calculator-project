@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<head>
+<head>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/ade43c3079.js" crossorigin="anonymous"></script>
+    
+</head>
+<body>
+    <div class="root-container calculator">
+        <div class="container">
+            <i class="icon fa-solid fa-list-ul"></i>
+            <div class="display">
+                <input type="text" value="0" id="display" disabled>
+            </div>
+            <div class="row1">
+                    <button onclick="clearAll(event)" class="ac first-row">AC</button>
+                    <button onclick="toggleSign(event)" class="ac first-row">+/-</button>
+                    <button onclick="handlePercent(event)" class="ac first-row">%</button>
+                    <button onclick="handleOperator(event, '/')" class="ac links"><i class="fa-solid fa-divide"></i></button>
+                </div>
+                <div class="row1">
+                    <button onclick="handleBtnClick(event, '7')" class="ac">7</button>
+                    <button onclick="handleBtnClick(event, '8')" class="ac">8</button>
+                    <button onclick="handleBtnClick(event, '9')" class="ac">9</button>
+                    <button onclick="handleOperator(event, '*')" class="ac links"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+                <div class="row1">
+                    <button onclick="handleBtnClick(event, '4')" class="ac">4</button>
+                    <button onclick="handleBtnClick(event, '5')" class="ac">5</button>
+                    <button onclick="handleBtnClick(event, '6')" class="ac">6</button>
+                    <button onclick="handleOperator(event, '-')" class="ac links"><i class="fa-solid fa-minus"></i></button>
+                </div>
+                <div class="row1">
+                    <button onclick="handleBtnClick(event, '1')" class="ac">1</button>
+                    <button onclick="handleBtnClick(event, '2')" class="ac">2</button>
+                    <button onclick="handleBtnClick(event, '3')" class="ac">3</button>
+                    <button onclick="handleOperator(event, '+')" class="ac links"><i class="fa-solid fa-plus"></i></button>
+                </div>
+                <div class="row1">
+                    <button class="ac"><i class="fa-solid fa-calculator"></i></button>
+                    <button onclick="handleBtnClick(event, '0')" class="ac">0</button>
+                    <button onclick="handleBtnClick(event, '.')" class="ac">.</button>
+                    <button onclick="handleEqual(event)" class="ac links"><i class="fa-solid fa-equals"></i></button>
+                </div>
+        </div>
+    </div>
+       <script src="./script.js"></script>     
+</body>
+</html>

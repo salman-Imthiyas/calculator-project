@@ -1,0 +1,45 @@
+.root-container{
+    display: flex;
+    justify-content: center;    
+}
+.container{
+    background-color: #000000;
+    width: 25%;
+    padding: 1em;
+    margin: 3%;
+}
+.icon{
+    color: #f0ae18;
+    font-size: 1.5em;
+}   
+.display input{
+    background-color: #000000;
+    text-align: right;
+    width: 100%;
+    color: #ffffff;
+    border: none;
+    font-size: 4em;
+    margin-top: 1.5em;
+}
+.row1{
+    display: flex;
+    justify-content: center;   
+}
+.ac{
+    font-size: 1.5em;
+    border-radius: 50%;
+    color: #ffffff;
+    margin: 0.3em;
+    height: 80px;
+    width: 80px;
+    border: none;
+    cursor: pointer;
+    background-color: #2a2a2c;
+}
+.links{
+    background-color: #ff9f0a
+}
+.first-row{
+    background-color: #5c5b60;
+
+}
